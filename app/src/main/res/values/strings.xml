@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mane-Kelsa</string>
+    <string name="available_today">Available Today</string>
+    <string name="call_button">Call</string>
+    <string name="save_button">Save</string>
+    <string name="search_hint">Search workers...</string>
+    <string name="daily_rate">Daily Rate</string>
+    <string name="profile_title">Create Profile</string>
+    <string name="active_status">Active</string>
+    <string name="select_worker">Select</string>
+    <string name="otp_button">Send OTP</string>
+</resources>

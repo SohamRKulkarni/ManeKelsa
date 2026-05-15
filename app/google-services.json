@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "725761449703",
+    "project_id": "mane-kelsa-d2c40",
+    "storage_bucket": "mane-kelsa-d2c40.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:725761449703:android:e569b1d9ce3563c9e78c42",
+        "android_client_info": {
+          "package_name": "com.manekelsa.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMiYN8lNhz4AlHg4MOTW6pXsupeYGi-gE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

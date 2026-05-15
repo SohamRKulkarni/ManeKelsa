@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಮನೆ-ಕೆಲಸ</string>
+    <string name="available_today">ಇಂದು ಲಭ್ಯ</string>
+    <string name="call_button">ಕರೆ ಮಾಡಿ</string>
+    <string name="save_button">ಉಳಿಸಿ</string>
+    <string name="search_hint">ಕೆಲಸಗಾರರನ್ನು ಹುಡುಕಿ...</string>
+    <string name="daily_rate">ದೈನಿಕ ದರ</string>
+    <string name="profile_title">ಪ್ರೊಫೈಲ್ ರಚಿಸಿ</string>
+    <string name="active_status">ಸಕ್ರಿಯವಾಗಿದೆ (Active)</string>
+    <string name="select_worker">ಅರಿಸಿ</string>
+    <string name="otp_button">OTP ಕಳಿಹೆಯಿರಿ</string>
+</resources>
